@@ -26,9 +26,11 @@ body{margin:0}
 a{color:#A3420A}a:hover{color:#7E3208}
 a:focus-visible{outline:2px solid #E8A274;outline-offset:3px}
 img{max-width:100%}
-@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+.contact-link{color:#EEECE7;text-decoration:none;border-bottom:1px solid #5A4030;padding-bottom:2px;transition:color .2s,border-color .2s}
+.contact-link:hover{color:#E8A274;border-color:#E8A274}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.contact-link{transition:none}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Westco Property Services", "alternateName": "Westco", "legalName": "Westco Services & Credit LLC", "url": "https://westcoaz.com/", "logo": "https://westcoaz.com/logo.png", "image": "https://westcoaz.com/hero.jpg", "description": "Property services, home watch, and project leadership for exceptional homes in Phoenix, Paradise Valley, Scottsdale, and across Arizona: renovations, construction management, vendor management, and seasonal services.", "email": "joe@westllc.co", "telephone": "+1-480-231-2613", "areaServed": ["Phoenix, AZ", "Paradise Valley, AZ", "Scottsdale, AZ", "Arizona"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Westco Property Services", "alternateName": "Westco", "legalName": "Westco Services & Credit LLC", "url": "https://westcoaz.com/", "logo": "https://westcoaz.com/logo.png", "image": "https://westcoaz.com/hero.jpg", "description": "Property services, home watch, and project leadership for exceptional homes in Phoenix, Paradise Valley, Scottsdale, and across Arizona: renovations, construction management, vendor management, and seasonal services.", "email": "joe@westllc.co", "telephone": "+1-480-231-2613", "contactPoint": {"@type": "ContactPoint", "name": "Joseph Keierleber, Director of Operations", "telephone": "+1-480-231-2613", "email": "joe@westllc.co", "contactType": "customer service", "areaServed": "US-AZ"}, "areaServed": ["Phoenix, AZ", "Paradise Valley, AZ", "Scottsdale, AZ", "Arizona"]}</script>
 </head>
 <body>
 <div style="font-family: 'Manrope', 'Helvetica Neue', Helvetica, sans-serif; color: #1E2422; background: #EEECE7; min-height: 100vh">
@@ -152,19 +154,30 @@ img{max-width:100%}
 </section>
 
 <section id="contact" aria-labelledby="contact-h" style="background: #171B1A; color: #EEECE7">
-<div style="max-width: 1200px; margin: 0 auto; padding: 104px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 48px; align-items: end">
+<div style="max-width: 1200px; margin: 0 auto; padding: 104px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 56px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 16px">
 <span style="font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: #E8A274">Contact</span>
 <h2 id="contact-h" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: clamp(2rem, 3.6vw, 2.8rem); line-height: 1.15">Begin with a conversation.</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #C9C4BA; max-width: 480px">We take on a select number of clients, so every home receives our full attention. Introductions are welcome.</p>
+<div style="padding-top: 12px">
+<a href="mailto:joe@westllc.co?subject=Inquiry%20from%20westcoaz.com" style="display: inline-block; color: #FFFFFF; background: #BB4C09; text-decoration: none; padding: 18px 34px; font-size: 16px; font-weight: 600; letter-spacing: 0.04em">Request a Consultation</a>
 </div>
-<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 18px">
-<a href="mailto:joe@westllc.co?subject=Inquiry%20from%20westcoaz.com" style="color: #FFFFFF; background: #BB4C09; text-decoration: none; padding: 18px 34px; font-size: 16px; font-weight: 600; letter-spacing: 0.04em">Request a Consultation</a>
+</div>
+<div style="border: 1px solid #3F4542; padding: 40px 36px; display: flex; flex-direction: column; gap: 28px; max-width: 460px; width: 100%">
+<span style="font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: #9E998F">Your Point of Contact</span>
 <div style="display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 15px; line-height: 1.6; color: #C9C4BA">or reach us directly</span>
-<div style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 17px; line-height: 1.6">
-<a href="tel:+14802312613" style="color: #E8A274; text-underline-offset: 3px">480-231-2613</a>
-<a href="mailto:joe@westllc.co?subject=Inquiry%20from%20westcoaz.com" style="color: #E8A274; text-underline-offset: 3px">joe@westllc.co</a>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 32px; font-weight: 500; line-height: 1.1; color: #EEECE7">Joseph Keierleber</span>
+<span style="font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #E8A274">Director of Operations</span>
+</div>
+<div style="height: 1px; background: #3F4542"></div>
+<div style="display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: #9E998F">Phone</span>
+<a href="tel:+14802312613" class="contact-link" style="align-self: flex-start; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; letter-spacing: 0.04em">(480) 231-2613</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: #9E998F">Email</span>
+<a href="mailto:joe@westllc.co?subject=Inquiry%20from%20westcoaz.com" class="contact-link" style="align-self: flex-start; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px">joe@westllc.co</a>
 </div>
 </div>
 </div>
